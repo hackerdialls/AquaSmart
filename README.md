@@ -5,7 +5,7 @@
 ![Numerique](https://img.shields.io/badge/Analyse_Numerique-7_methodes-0077B6)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-> **Master 2 Genie Informatique — Analyse Numerique et Applications**  
+> **Master 1 Genie Informatique — Analyse Numerique et Applications**  
 > Universite Nangui Abrogoua, Abidjan, Cote d'Ivoire — 2025–2026  
 > Auteur : **Daouda Diallo**
 
